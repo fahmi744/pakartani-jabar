@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sistem Pakar Sayuran Jawa Barat</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Plus+Jakarta+Sans:wght@400;500;700&display=swap">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header class="hero">
+  <div class="hero-in">
+    <div class="brand">
+      <svg viewBox="0 0 32 32" width="30" height="30" aria-hidden="true"><path d="M6 26C6 13 14 6 27 5c0 13-7 21-19 21z" fill="#fff" opacity=".95"/><path d="M6 26C12 18 17 13 24 9" stroke="#2b6a38" stroke-width="2" fill="none" stroke-linecap="round"/></svg>
+      <span>PakarTani Jabar</span>
+    </div>
+    <h1>Sayuran apa yang cocok untuk lahanmu?</h1>
+    <p class="sub">Isi kondisi lahan, sistem menimbang pengetahuan pakar dan menampilkan peringkat sayuran beserta alasannya.</p>
+    <ul class="stats" id="stats"></ul>
+  </div>
+  <svg class="lanskap" viewBox="0 0 1440 220" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
+    <circle cx="1130" cy="66" r="34" fill="#f6d365"/>
+    <path fill="#3f7f6a" d="M0 150 190 92 300 128 520 40 600 62 640 50 860 150 1010 96 1220 140 1440 84V220H0z"/>
+    <path fill="#2f6e45" d="M0 172C190 120 330 190 540 150S900 104 1090 152s270 6 350-12v80H0z"/>
+    <path fill="#4f9a45" d="M0 190c250-40 430 22 720-6s500-36 720 0v36H0z"/>
+    <g fill="none" stroke="#c6e26b" stroke-width="3" opacity=".55"><path d="M0 204c250-34 430 18 720-6s500-30 720 0"/><path d="M0 218c250-28 430 14 720-5s500-24 720 0"/></g>
+  </svg>
+</header>
+<nav class="tabs" role="tablist" aria-label="Menu utama">
+  <button role="tab" data-tab="konsultasi" aria-selected="true">Konsultasi</button>
+  <button role="tab" data-tab="riwayat" aria-selected="false">Riwayat <span class="cnt" id="cnt" hidden></span></button>
+  <button role="tab" data-tab="basis" aria-selected="false">Basis pengetahuan</button>
+  <button role="tab" data-tab="uji" aria-selected="false">Pengujian</button>
+</nav>
+<main class="wrap">
+  <section id="konsultasi" class="panel">
+    <details class="guide" open><summary>Cara menggunakan</summary>
+      <ol><li>Isi ketinggian dan suhu lahan, atau pilih contoh daerah.</li><li>Pilih jenis tanah dan musim tanam.</li><li>Tekan <b>Lihat rekomendasi</b>. Hasil otomatis tersimpan di Riwayat.</li></ol>
+    </details>
+    <div class="presets"><span>Contoh daerah (perkiraan):</span><span id="presets"></span></div>
+    <form id="form" autocomplete="off"></form>
+    <div id="hasil" aria-live="polite"></div>
+  </section>
+  <section id="riwayat" class="panel" hidden></section>
+  <section id="basis" class="panel" hidden></section>
+  <section id="uji" class="panel" hidden></section>
+</main>
+<footer class="foot" id="foot"></footer>
+<div class="toast" id="toast" role="status"></div>
+<script src="data/pengetahuan.js"></script>
+<script src="js/engine.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>

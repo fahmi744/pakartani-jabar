@@ -1,0 +1,10 @@
+Taruh foto tanah di folder ini dengan nama PERSIS seperti ini:
+
+  lempung_berpasir.jpg
+  lempung.jpg
+  liat.jpg
+
+- Boleh juga .jpeg, .png, atau .webp
+- Huruf kecil semua, pakai garis bawah ( _ ) bukan spasi
+- Foto mendatar (landscape) paling pas, misalnya 800 x 600
+- Kalau foto tidak muncul di Windows, cek jangan sampai namanya jadi "liat.jpg.jpg"
