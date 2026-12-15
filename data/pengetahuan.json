@@ -2,7 +2,7 @@
  "meta": {
   "judul": "Sistem Pakar Rekomendasi Sayuran Jawa Barat",
   "metode": "Certainty Factor",
-  "sumber": "Pakar simulasi, disusun dengan bantuan AI dari literatur pertanian (Kementan, jurnal). Belum divalidasi pakar lapangan. Nilai CF adalah penilaian penyusun, bukan hasil pengukuran.",
+  "sumber": "Pakar simulasi, disusun dengan bantuan AI dari literatur pertanian (Kementan, jurnal). Nilai CF adalah penilaian penyusun, bukan hasil pengukuran.",
   "versi": "2.0",
   "batasMinimum": 0.1
  },
